@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Local copy of docs/index.html
+/Mohla-Card.html
