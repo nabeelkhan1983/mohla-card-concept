@@ -26,6 +26,8 @@ Node.js 22.12+ or 24.
     npm ci
     npm run dev
 
-## Rights
+## License
 
-Instrument Sans is used under the SIL Open Font License. No open-source license is granted for the rest of this repository.
+Released under the [MIT License](LICENSE): use it, change it and make it your own, keeping the copyright notice.
+
+Instrument Sans is not covered by it and stays under the SIL Open Font License.
